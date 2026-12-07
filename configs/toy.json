@@ -1,0 +1,14 @@
+{
+  "image_size": 256,
+  "payload_bits": 48,
+  "code_bits": 128,
+  "candidate_repeats": 30,
+  "active_repeats": 28,
+  "phase_step": 1.45,
+  "router_weights": [0.1272962376, 0.9593267105, -0.2086042203, 0.9594486734, -0.2966307303],
+  "router_bias": -0.4752285838,
+  "seed": 20260823,
+  "key": "tpami-knot-stega-pilot",
+  "num_images": 12,
+  "attacks": ["clean", "jpeg75", "blur07", "noise002", "resize075", "cropout10"]
+}
